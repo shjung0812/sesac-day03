@@ -2,6 +2,8 @@ todo/
 resume/
 error-practice/
 interview/
+collect/
+hollys_stores.csv
 pyproject.toml
 uv.lock
 .python-version
@@ -12,5 +14,6 @@ AGENTS.md
 .venv/
 .vscode/
 .playwright-mcp/
+
 .streamlit/
 docs/

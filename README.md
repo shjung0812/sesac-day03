@@ -41,15 +41,15 @@ python3 interview/chat.py
 API 키는 `UPSTAGE_API_KEY` 환경 변수 또는 형제 폴더 `../sesac-day02/.env`에서 읽습니다. 면접 중 `종료`를 입력하면 지금까지의 답변에 대한 최종 피드백을 받습니다.
 
 1. MCP는 Codex에게 무엇을 할 수 있게 해 주고, 오늘 실습에서 MCP로 한 일은?
-   - 답:
+   - 답:  MCP는 코덱스에게 도구를 자연어로 처리할 수 있게 해주고, mcp를 사용해서 자연어를 통해 브라우저를 열고, 검색을 했으며 스타벅스, hollys등의 매장 정보들을 저장했습니다. 
 2. 스킬은 무엇인가요?
-   - 답:
+   - 답: 스킬은 llm을 통해 작업하는데 있어서 일관된 처리 절차를 보장해주는 작업정의와 실행 순서 입니다. 
 
 ## 제출 전 확인
 
 마친 항목은 `[ ]` 안에 알파벳 `v`를 적어 `[v]`로 바꿉니다.
 
-- [ ] `todo/requirements.md`와 화면 시안대로 `todo/app.py`를 만들었습니다
-- [ ] 앱을 다시 켜도 할 일이 남는 것을 확인했습니다
-- [ ] 데이터 수집(과제 2): `collect/requirements-aitimes.md`를 직접 썼고, `collect/aitimes.py`로 `collect/news_aitimes.csv`에 목록 10쪽을 모았으며, 같은 링크와 기사 본문이 없는 것을 확인했습니다
-- [ ] MCP와 스킬 두 질문의 답을 적었습니다
+- [v] `todo/requirements.md`와 화면 시안대로 `todo/app.py`를 만들었습니다
+- [v] 앱을 다시 켜도 할 일이 남는 것을 확인했습니다
+- [v] 데이터 수집(과제 2): `collect/requirements-aitimes.md`를 직접 썼고, `collect/aitimes.py`로 `collect/news_aitimes.csv`에 목록 10쪽을 모았으며, 같은 링크와 기사 본문이 없는 것을 확인했습니다
+- [v] MCP와 스킬 두 질문의 답을 적었습니다

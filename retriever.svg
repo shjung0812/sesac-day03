@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" role="img" aria-labelledby="title desc">
+  <title id="title">꼬리를 흔드는 리트리버 강아지</title>
+  <desc id="desc">황금빛 털과 초록 목걸이를 한 포근한 리트리버 강아지 캐릭터</desc>
+  <style>
+    .tail { transform-box: fill-box; transform-origin: 12% 77%; animation: wag .65s ease-in-out infinite alternate; }
+    .breath { transform-box: fill-box; transform-origin: 50% 92%; animation: breathe 3.5s ease-in-out infinite; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 5.2s ease-in-out infinite; }
+    .ear { transform-box: fill-box; transform-origin: 50% 0%; animation: ear-flop 3.8s ease-in-out infinite; }
+    .ear.right { animation-delay: -.18s; }
+    .sparkle { transform-box: fill-box; transform-origin: center; animation: float 3.1s ease-in-out infinite; }
+    .sparkle.s2 { animation-delay: -1.4s; }
+    @keyframes wag { from { transform: rotate(-17deg); } to { transform: rotate(20deg); } }
+    @keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.022); } }
+    @keyframes blink { 0%, 39%, 44%, 100% { transform: scaleY(1); } 41%, 42% { transform: scaleY(.08); } }
+    @keyframes ear-flop { 0%, 78%, 85%, 100% { transform: rotate(0); } 81% { transform: rotate(7deg); } }
+    @keyframes float { 0%, 100% { opacity: .45; transform: translateY(0) scale(.9); } 50% { opacity: 1; transform: translateY(-5px) scale(1.08); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+
+  <circle cx="120" cy="109" r="86" fill="#f4e8d3"/>
+  <circle cx="120" cy="109" r="76" fill="none" stroke="#d8bd91" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <g class="sparkle" fill="#bd8c4e">
+    <path d="M43 69c2.6 7.2 4.2 8.8 11.4 11.4C47.2 83 45.6 84.6 43 91.8 40.4 84.6 38.8 83 31.6 80.4 38.8 77.8 40.4 76.2 43 69Z"/>
+  </g>
+  <g class="sparkle s2" fill="#7f9b70">
+    <path d="M194 101c2 5.6 3.3 6.9 8.9 8.9-5.6 2-6.9 3.3-8.9 8.9-2-5.6-3.3-6.9-8.9-8.9 5.6-2 6.9-3.3 8.9-8.9Z"/>
+  </g>
+  <ellipse cx="120" cy="193" rx="61" ry="9" fill="#3d3123" opacity=".12"/>
+
+  <g class="tail" fill="none" stroke="#513d28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M158 157c20 9 34 4 38-8 4-12-3-24-14-29-10-5-21-2-28 7" stroke-width="21"/>
+    <path d="M158 157c20 9 34 4 38-8 4-12-3-24-14-29-10-5-21-2-28 7" stroke="#d19a50" stroke-width="14"/>
+  </g>
+
+  <g class="breath">
+    <path d="M69 151c-2 17 4 32 18 42h67c16-10 21-25 16-43-6-19-26-30-52-30-26 0-45 12-49 31Z" fill="#513d28"/>
+    <path d="M76 151c-2 14 4 27 15 35h57c12-8 17-20 13-35-5-15-22-24-43-24-21 0-38 9-42 24Z" fill="#dca95f"/>
+    <path d="M104 157c-1 12 5 21 15 24 10 3 17-2 18-11 1-9-6-17-17-19-7-1-13 1-16 6Z" fill="#f4dfbd"/>
+    <path d="M84 178c9 5 18 6 27 2m43-4c-6 5-13 7-20 5" fill="none" stroke="#bd8744" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+
+    <path d="M75 91c-4-10-2-24 3-34 2 16 12 25 25 28 12-8 27-10 42-5 10-5 17-13 21-25 7 12 9 24 4 37 8 12 9 27 3 40-8 17-27 26-54 26-27 0-47-9-55-26-7-14-4-29 11-41Z" fill="#513d28"/>
+    <g class="ear">
+      <path d="M77 78c-14-3-25 6-27 23-2 18 7 35 19 37 9 1 15-10 16-25 1-17-1-32-8-35Z" fill="#c88d48" stroke="#513d28" stroke-width="3"/>
+      <path d="M69 91c-6 5-8 17-4 27" fill="none" stroke="#e8bf83" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g class="ear right">
+      <path d="M163 78c14-3 25 6 27 23 2 18-7 35-19 37-9 1-15-10-16-25-1-17 1-32 8-35Z" fill="#c88d48" stroke="#513d28" stroke-width="3"/>
+      <path d="M171 91c6 5 8 17 4 27" fill="none" stroke="#e8bf83" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path d="M79 91c8-12 23-19 41-19s33 7 41 19c8 12 8 27 0 39-8 12-22 18-41 18s-33-6-41-18c-8-12-8-27 0-39Z" fill="#efca91"/>
+    <path d="M89 124c4-13 16-19 31-19s27 6 31 19c4 12-8 22-31 22s-35-10-31-22Z" fill="#f7ead3"/>
+
+    <path d="M85 148c9 8 21 12 35 12s26-4 35-12l1 12c-8 9-21 14-36 14s-28-5-36-14l1-12Z" fill="#7f9b70"/>
+    <path d="m111 164 9 6 9-6-2 16-7 5-7-5-2-16Z" fill="#d7b36f"/>
+
+    <g class="blink" fill="#513d28">
+      <path d="M93 105c4-6 12-6 16 0-4 6-12 6-16 0Z"/>
+      <path d="M131 105c4-6 12-6 16 0-4 6-12 6-16 0Z"/>
+      <circle cx="99" cy="103" r="2" fill="#fff9ee"/><circle cx="137" cy="103" r="2" fill="#fff9ee"/>
+    </g>
+    <ellipse cx="120" cy="120" rx="9" ry="6.5" fill="#513d28"/>
+    <path d="M116 119c2-2 6-2 8 0" fill="none" stroke="#846340" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M120 126v4m0 0c-4 5-8 4-11 1m11-1c4 5 8 4 11 1" fill="none" stroke="#513d28" stroke-width="2" stroke-linecap="round"/>
+    <path d="M93 122 76 120m17 8-17 3m71-9 17-2m-17 10 17 3" fill="none" stroke="#ad8557" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="90" cy="120" r="4" fill="#d98d72" opacity=".45"/><circle cx="150" cy="120" r="4" fill="#d98d72" opacity=".45"/>
+  </g>
+</svg>
