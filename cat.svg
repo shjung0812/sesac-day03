@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" role="img" aria-labelledby="title desc">
+  <title id="title">꼬리를 흔들고 눈을 깜빡이는 고양이</title>
+  <desc id="desc">부드러운 크림색 털과 초록 목도리를 한 고양이 캐릭터</desc>
+  <style>
+    .tail { transform-box: fill-box; transform-origin: 84% 82%; animation: swish 3.8s ease-in-out infinite; }
+    .breath { transform-box: fill-box; transform-origin: 50% 90%; animation: breathe 3.7s ease-in-out infinite; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 5.8s ease-in-out infinite; }
+    .ear { transform-box: fill-box; transform-origin: 50% 100%; animation: ear-twitch 7s ease-in-out infinite; }
+    .sparkle { transform-box: fill-box; transform-origin: center; animation: float 3.3s ease-in-out infinite; }
+    .sparkle.s2 { animation-delay: -1.6s; }
+    @keyframes swish { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(12deg); } }
+    @keyframes breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.025); } }
+    @keyframes blink { 0%, 43%, 48%, 100% { transform: scaleY(1); } 45%, 46% { transform: scaleY(.08); } }
+    @keyframes ear-twitch { 0%, 78%, 83%, 100% { transform: rotate(0); } 80% { transform: rotate(-7deg); } }
+    @keyframes float { 0%, 100% { opacity: .45; transform: translateY(0) scale(.9); } 50% { opacity: 1; transform: translateY(-5px) scale(1.08); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+
+  <circle cx="120" cy="109" r="86" fill="#e8eee0"/>
+  <circle cx="120" cy="109" r="76" fill="none" stroke="#b8c8b2" stroke-width="1.5" stroke-dasharray="2 7"/>
+  <g class="sparkle" fill="#788f71">
+    <path d="M43 69c2.6 7.2 4.2 8.8 11.4 11.4C47.2 83 45.6 84.6 43 91.8 40.4 84.6 38.8 83 31.6 80.4 38.8 77.8 40.4 76.2 43 69Z"/>
+  </g>
+  <g class="sparkle s2" fill="#c58d70">
+    <path d="M194 101c2 5.6 3.3 6.9 8.9 8.9-5.6 2-6.9 3.3-8.9 8.9-2-5.6-3.3-6.9-8.9-8.9 5.6-2 6.9-3.3 8.9-8.9Z"/>
+  </g>
+  <ellipse cx="120" cy="193" rx="61" ry="9" fill="#23352d" opacity=".11"/>
+
+  <g class="tail" fill="none" stroke="#263a30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M83 154c-21 13-39 10-43-3-4-12 4-24 17-28 9-3 17 1 21 7" stroke-width="20"/>
+    <path d="M83 154c-21 13-39 10-43-3-4-12 4-24 17-28 9-3 17 1 21 7" stroke="#dfcfb5" stroke-width="13"/>
+  </g>
+
+  <g class="breath">
+    <path d="M79 145c-8 11-11 23-9 35 2 10 11 15 24 15h53c14 0 23-8 22-20-1-20-16-37-38-42-22-5-41 0-52 12Z" fill="#263a30"/>
+    <path d="M84 146c-7 11-9 22-6 32 2 7 8 10 18 10h48c11 0 17-6 16-14-1-16-14-29-32-33-18-4-34-1-44 5Z" fill="#e8d9c3"/>
+    <path d="M113 151c-1 13 5 22 15 26 8 3 15-1 17-9 2-8-4-17-15-21-7-2-13-1-17 4Z" fill="#f7efe2"/>
+    <path d="M90 177c7 7 20 8 30 3" fill="none" stroke="#b99e7d" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+
+    <path d="M77 91 72 53l31 20c11-5 24-5 35 0l30-21-6 42c8 11 9 25 3 38-8 17-26 26-50 26-24 0-43-9-51-26-7-13-5-29 3-41Z" fill="#263a30"/>
+    <path d="m83 86-4-22 20 13c-6 2-11 5-16 9Zm72-9 19-14-4 23c-4-4-9-7-15-9Z" fill="#d7957b"/>
+    <path d="M83 91c8-11 22-18 38-18s30 7 38 18c8 10 9 23 3 35-7 14-22 21-41 21s-35-7-42-21c-6-12-4-25 4-35Z" fill="#f2e8d8"/>
+
+    <path d="M91 146c8 6 19 9 31 9s23-3 31-9l2 12c-7 9-20 14-33 14s-26-5-33-14l2-12Z" fill="#7f9b70"/>
+    <path d="m112 161 10 7 10-7-2 19-8 6-8-6-2-19Z" fill="#9fb48a"/>
+
+    <g class="blink" fill="#263a30">
+      <path d="M94 111c4-7 13-8 18-1-4 7-13 8-18 1Z"/>
+      <path d="M128 110c5-7 14-6 18 1-5 7-14 6-18-1Z"/>
+      <circle cx="102" cy="109" r="2" fill="#fffaf1"/><circle cx="137" cy="109" r="2" fill="#fffaf1"/>
+    </g>
+    <path d="m116 121 4-3 4 3-4 4-4-4Z" fill="#c47e68"/>
+    <path d="M120 125v4m0 0c-4 5-8 5-12 2m12-2c4 5 8 5 12 2" fill="none" stroke="#263a30" stroke-width="2" stroke-linecap="round"/>
+    <path d="M91 122 72 119m20 8-19 4m76-9 19-3m-20 11 19 4" fill="none" stroke="#8f8778" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="89" cy="121" r="4" fill="#d9957c" opacity=".52"/><circle cx="151" cy="121" r="4" fill="#d9957c" opacity=".52"/>
+  </g>
+</svg>
